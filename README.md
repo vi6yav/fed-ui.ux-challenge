@@ -14,6 +14,13 @@ This project showcases a clean, user-friendly, and visually engaging homepage fo
 - Support both Light Mode and Dark Mode experiences
 - Ensure responsiveness across screen sizes
 
+## Figma Design
+
+View the design here:
+
+(https://www.figma.com/design/fd2S03gZXzo7Tw1ePsdbO1/Untitled?node-id=0-1&t=HSjKWnlIqe4ati9d-1)
+
+
 ## Features
 
 - Modern fintech-inspired UI
